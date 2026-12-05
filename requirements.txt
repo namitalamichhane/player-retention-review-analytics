@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
+jupyter
+ipykernel
+plotly
+google-play-scraper
+nltk
+gensim
